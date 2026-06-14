@@ -1,0 +1,6 @@
+{
+  "name": "QR Message Board",
+  "description": "Convert messages, text notes, URLs, WiFi login details, and contact cards into QR codes instantly. Save custom QR graphics, print labels, or scan barcodes and existing QR codes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
